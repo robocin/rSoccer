@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use rSoccer in a publication, please cite the conference paper below."
+type: software
+title: rSoccer
+authors:
+  - given-names: Felipe B.
+    family-names: Martins
+  - given-names: Mateus G.
+    family-names: Machado
+repository-code: "https://github.com/robocin/rSoccer"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "rSoccer: A Framework for Studying Reinforcement Learning in Small and Very Small Size Robot Soccer"
+  authors:
+    - given-names: Felipe B.
+      family-names: Martins
+    - given-names: Mateus G.
+      family-names: Machado
+    - given-names: Hansenclever F.
+      family-names: Bassani
+    - given-names: Pedro H. M.
+      family-names: Braga
+    - given-names: Edna S.
+      family-names: Barros
+  collection-title: "RoboCup 2021: Robot World Cup XXIV"
+  editors:
+    - given-names: Rachid
+      family-names: Alami
+    - given-names: Joydeep
+      family-names: Biswas
+    - given-names: Maya
+      family-names: Cakmak
+    - given-names: Oliver
+      family-names: Obst
+  publisher:
+    name: Springer International Publishing
+    city: Cham
+  year: 2022
+  start: 165
+  end: 176
+  isbn: "978-3-030-98682-7"
+  doi: "10.1007/978-3-030-98682-7_14"
